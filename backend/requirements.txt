@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+puthon-multipart
+pypdf
